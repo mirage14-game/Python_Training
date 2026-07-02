@@ -1,0 +1,5 @@
+a =  input("enter ur fav number: ")
+print(type(a))
+ac = int(a)
+print(ac)
+print(type(ac))
